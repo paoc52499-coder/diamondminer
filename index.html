@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DiamondMiner — $DIA Solana Token</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>💎 DiamondMiner</h1>
+    <p class="tagline">Official site for the $DIA Solana token — dig your digital wealth!</p>
+
+    <div id="wallet" class="card">
+      <button id="connectBtn">Connect Phantom Wallet</button>
+      <div id="walletInfo" class="hidden">
+        <p>Public Key: <span id="pubkey"></span></p>
+      </div>
+    </div>
+
+    <div id="token-tools" class="card">
+      <h2>$DIA Token Tools</h2>
+      <label>Token Mint Address (paste your $DIA mint):</label>
+      <input id="mintInput" placeholder="Enter $DIA token mint address" />
+      <button id="checkBalBtn">Check My $DIA Balance</button>
+      <p id="balanceResult"></p>
+    </div>
+
+    <div class="card">
+      <h2>Create your $DIA Token (Devnet)</h2>
+      <p>Follow <code>create_token.sh</code> to mint your $DIA token on devnet using Solana CLI + SPL Token.</p>
+      <a class="btn" href="README.md" target="_blank">Open README (instructions)</a>
+    </div>
+
+    <footer>
+      <p>💎 Follow <a href="https://x.com/Diamonminer" target="_blank">@DiamonMiner</a> on X</p>
+      <p>Made with 💎 on Solana</p>
+    </footer>
+  </main>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
